@@ -1,0 +1,18 @@
+# data — regenerate with build_universe.py and fetch_data.py
+prices.csv
+prices_survivors.csv
+benchmark.csv
+membership.csv
+tickers.txt
+trades.csv
+equity_curve.csv
+
+# caches
+.yf_cache/
+.ff_cache/
+__pycache__/
+*.pyc
+
+# os
+.DS_Storeequity-curve.csv
+prices-survivors.csv
